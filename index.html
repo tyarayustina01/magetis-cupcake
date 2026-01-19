@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mageti's Cupcake - Manis di Setiap Gigitan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #fce7f3 0%, #ffffff 50%, #dbeafe 100%);
+            min-height: 100vh;
+        }
+        .font-cursive { 
+            font-family: 'Pacifico', cursive;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .hover-scale {
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #ec4899, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-pink-500 font-cursive">Mageti's Cupcake By Tyara</a>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-pink-500 transition">Beranda</a>
+                <a href="#menu" class="hover:text-pink-500 transition">Menu</a>
+                <a href="#about" class="hover:text-pink-500 transition">Tentang Kami</a>
+            </div>
+            <a href="https://wa.me/6283166433347" class="bg-gradient-to-r from-pink-500 to-blue-500 text-white px-6 py-2 rounded-full hover:opacity-90 transition shadow-lg text-sm md:text-base">Pesan Sekarang</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-6">
+        <div class="container mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                    Warna-warni <span class="gradient-text font-cursive">Kebahagiaan</span> dalam Cupcake!
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 max-w-lg">
+                    Mageti's Cupcake menghadirkan varian cupcake paling lengkap dan lezat. Dari tekstur lembut  hingga  warna cream   yang ceria untuk setiap perayaan kebahagiaan Anda.
+                </p>
+                <div class="flex flex-col sm:flex-row items-start gap-4">
+                    <div class="flex flex-col">
+                        <a href="https://wa.me/6283166433347" class="bg-blue-500 text-white px-8 py-4 rounded-2xl text-center font-bold hover:bg-blue-600 transition shadow-xl flex items-center justify-center">
+                            <i class="fab fa-whatsapp mr-2 text-xl"></i> 0831-6643-3347
+                        </a>
+                        <span class="text-xs text-gray-500 mt-2 ml-2 font-medium">Tyara Yustina Hapsari as Owner</span>
+                    </div>
+                    <a href="#menu" class="bg-white text-pink-500 border-2 border-pink-500 px-8 py-4 rounded-2xl text-center font-bold hover:bg-pink-50 transition">
+                        Lihat Menu Favorit
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center relative">
+                <div class="w-72 h-72 md:w-96 md:h-96 bg-blue-100 rounded-full absolute blur-3xl opacity-60"></div>
+                <div class="w-72 h-72 md:w-96 md:h-96 bg-pink-100 rounded-full absolute blur-3xl opacity-60 -translate-x-10"></div>
+                <div class="relative floating">
+                    <img src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&q=80&w=800" alt="Koleksi Cupcake Berwarna" class="rounded-[3rem] shadow-2xl w-full max-w-md object-cover border-8 border-white">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-white/50">
+        <div class="container mx-auto">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <!-- Single Supportive Image for About Section -->
+                <div class="lg:w-1/2">
+                    <div class="relative group">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-pink-400 to-blue-400 rounded-[2.5rem] blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+                        <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&q=80&w=800" alt="Kumpulan Produk Cupcake Mageti yang Colorful" class="relative rounded-[2rem] shadow-2xl hover-scale w-full h-[450px] object-cover border-4 border-white">
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <h2 class="text-4xl font-bold mb-6 font-cursive text-pink-500">Tentang Mageti's Cupcake</h2>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        Berawal dari kecintaan terhadap seni kuliner, <span class="font-bold text-pink-600">Mageti's Cupcake By Tyara</span> telah menjadi bagian dari industri pembuatan kue serta toko kue tertua  di Magetan sejak <span class="bg-pink-100 px-2 rounded">tahun 2007</span>. Dengan pengalaman lebih dari 15 tahun, kami berkomitmen menjaga cita rasa tradisional dengan sentuhan desain modern yang *colorful*.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed mb-8">
+                        Kami percaya bahwa setiap cupcake adalah sebuah karya seni. Setiap adonan dibuat secara homemade dengan dedikasi tinggi untuk memastikan kualitas terbaik sampai ke tangan pelanggan kami. Foto di samping menampilkan ragam koleksi produk kami yang selalu ceria dan penuh warna.
+                    </p>
+                    <div class="glass p-6 rounded-2xl border-l-4 border-blue-500">
+                        <h4 class="font-bold text-blue-600 mb-2 flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2"></i> Kunjungi Toko Kami:
+                        </h4>
+                        <p class="text-gray-600 italic">
+                            Desa Genilangit, Jl. Melati, Kec. Poncol, Kab. Magetan
+                        </p>
+                        <div class="mt-4 pt-4 border-t border-blue-100">
+                            <p class="text-sm font-semibold text-gray-700">WhatsApp: 0831-6643-3347</p>
+                            <p class="text-xs text-gray-500">Tyara Yustina as Owner</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 px-6 bg-white/30">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 font-cursive text-pink-500">Menu cupcake </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Kami menghadirkan cupcake dengan warna-warna ceria yang aman dikonsumsi dengan rasa yang tak terlupakan.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Menu Item 1: Pink Pastel -->
+                <div class="bg-white rounded-[2rem] overflow-hidden shadow-xl hover-scale border border-pink-50">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&q=80&w=600" alt="Pinky Cotton Candy" class="w-full h-64 object-cover">
+                        <span class="absolute top-4 right-4 bg-pink-500 text-white px-4 py-1 rounded-full text-sm font-bold">Best Seller</span>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-bold text-2xl mb-2 text-pink-600">Pinky Cotton Candy</h4>
+                        <p class="text-gray-600 mb-6">Sensasi permen kapas lembut dengan topping mutiara gula yang cantik.</p>
+                        <div class="flex justify-between items-center pt-4 border-t border-gray-100">
+                            <span class="text-2xl font-bold text-gray-800">Rp 15.000</span>
+                            <a href="https://wa.me/6283166433347?text=Halo%20Mageti's%20Cupcake,%20saya%20ingin%20pesan%20Pinky%20Cotton%20Candy" class="text-blue-500 hover:text-blue-700 font-bold flex items-center">
+                                Pesan <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2: Blue Ocean -->
+                <div class="bg-white rounded-[2rem] overflow-hidden shadow-xl hover-scale border border-blue-50">
+                    <div class="relative">
+                        <img src="https://www.pinterest.com/pin/blue-cupcake-with-elegant-frosting--2322237299590914/" alt="Blue Ocean Breeze" class="w-full h-64 object-cover">
+                        <span class="absolute top-4 right-4 bg-blue-500 text-white px-4 py-1 rounded-full text-sm font-bold">Terbaru</span>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-bold text-2xl mb-2 text-blue-600">Blue Ocean Breeze</h4>
+                        <p class="text-gray-600 mb-6">Warna biru samudra yang menenangkan dengan rasa blueberry mint yang segar.</p>
+                        <div class="flex justify-between items-center pt-4 border-t border-gray-100">
+                            <span class="text-2xl font-bold text-gray-800">Rp 17.500</span>
+                            <a href="https://wa.me/6283166433347?text=Halo%20Mageti's%20Cupcake,%20saya%20ingin%20pesan%20Blue%20Ocean" class="text-blue-500 hover:text-blue-700 font-bold flex items-center">
+                                Pesan <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3: Rainbow Magic -->
+                <div class="bg-white rounded-[2rem] overflow-hidden shadow-xl hover-scale border border-purple-50">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1599785209796-786432b228bc?auto=format&fit=crop&q=80&w=600" alt="Rainbow Magic" class="w-full h-64 object-cover">
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-bold text-2xl mb-2 text-purple-600">Rainbow Magic</h4>
+                        <p class="text-gray-600 mb-6">Satu cupcake dengan taburan topping warna pelangi dan kejutan cokelat di dalamnya.</p>
+                        <div class="flex justify-between items-center pt-4 border-t border-gray-100">
+                            <span class="text-2xl font-bold text-gray-800">Rp 20.000</span>
+                            <a href="https://wa.me/6283166433347?text=Halo%20Mageti's%20Cupcake,%20saya%20ingin%20pesan%20Rainbow%20Magic" class="text-blue-500 hover:text-blue-700 font-bold flex items-center">
+                                Pesan <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4: Sunshine Yellow -->
+                <div class="bg-white rounded-[2rem] overflow-hidden shadow-xl hover-scale border border-yellow-50">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&q=80&w=600" alt="Sunshine Lemon" class="w-full h-64 object-cover">
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-bold text-2xl mb-2 text-yellow-600">Sunshine Lemon</h4>
+                        <p class="text-gray-600 mb-6">Warna kuning cerah dengan rasa lemon asli yang memberikan semangat.</p>
+                        <div class="flex justify-between items-center pt-4 border-t border-gray-100">
+                            <span class="text-2xl font-bold text-gray-800">Rp 16.000</span>
+                            <a href="https://wa.me/6283166433347?text=Halo%20Mageti's%20Cupcake,%20saya%20ingin%20pesan%20Sunshine%20Lemon" class="text-blue-500 hover:text-blue-700 font-bold flex items-center">
+                                Pesan <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 5: Purple Lavender -->
+                <div class="bg-white rounded-[2rem] overflow-hidden shadow-xl hover-scale border border-indigo-50">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1599785209707-345f5997cce7?auto=format&fit=crop&q=80&w=600" alt="Purple Lavender" class="w-full h-64 object-cover">
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-bold text-2xl mb-2 text-indigo-600">Purple Velvet</h4>
+                        <p class="text-gray-600 mb-6">cupcake dengan  warna ungu& mewah dengan rasa taro yang unik dan krim lembut.</p>
+                        <div class="flex justify-between items-center pt-4 border-t border-gray-100">
+                            <span class="text-2xl font-bold text-gray-800">Rp 19.000</span>
+                            <a href="https://wa.me/6283166433347?text=Halo%20Mageti's%20Cupcake,%20saya%20ingin%20pesan%20Purple%20Velvet" class="text-blue-500 hover:text-blue-700 font-bold flex items-center">
+                                Pesan <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 6: Minty Green -->
+                <div class="bg-white rounded-[2rem] overflow-hidden shadow-xl hover-scale border border-green-50">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1587668178277-295251f900ce?auto=format&fit=crop&q=80&w=600" alt="Minty Chocolate" class="w-full h-64 object-cover">
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-bold text-2xl mb-2 text-green-600">Minty Choco Green</h4>
+                        <p class="text-gray-600 mb-6">Hijau mint yang menyejukkan dipadu dengan butiran cokelat melimpah.</p>
+                        <div class="flex justify-between items-center pt-4 border-t border-gray-100">
+                            <span class="text-2xl font-bold text-gray-800">Rp 18.000</span>
+                            <a href="https://wa.me/6283166433347?text=Halo%20Mageti's%20Cupcake,%20saya%20ingin%20pesan%20Minty%20Green" class="text-blue-500 hover:text-blue-700 font-bold flex items-center">
+                                Pesan <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Floating Button (Mobile) -->
+    <a href="https://wa.me/6283166433347" class="md:hidden fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl z-[100] animate-bounce">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="bg-white py-12 px-6 border-t border-gray-100">
+        <div class="container mx-auto text-center">
+            <h3 class="font-cursive text-4xl text-pink-500 mb-6">Mageti's Cupcake</h3>
+            <div class="mb-4">
+                <p class="text-gray-800 font-bold">0831-6643-3347</p>
+                <p class="text-xs text-gray-500">Tyara Yustina as Owner</p>
+            </div>
+            <p class="text-gray-500 mb-2 max-w-md mx-auto italic">Industri Pembuatan Kue & Toko Kue Sejak 2007</p>
+            <p class="text-gray-500 mb-8 max-w-md mx-auto">Toko cupcake paling berwarna dan lengkap di kota Magetan. Kami melayani pesanan harian dan acara spesial.</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="w-12 h-12 glass rounded-full flex items-center justify-center text-pink-500 hover:bg-pink-500 hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="w-12 h-12 glass rounded-full flex items-center justify-center text-blue-500 hover:bg-blue-500 hover:text-white transition"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="w-12 h-12 glass rounded-full flex items-center justify-center text-red-500 hover:bg-red-500 hover:text-white transition"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <p class="text-gray-400 text-sm">© 2024 Mageti's Cupcake • Desa Genilangit, Jl. Melati, Kec. Poncol, Kab. Magetan</p>
+        </div>
+    </footer>
+
+</body>
+</html>
